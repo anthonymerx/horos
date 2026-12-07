@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/antonsoo/horos)
+Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/horos)
 
 # PolyForm Noncommercial License 1.0.0
 
