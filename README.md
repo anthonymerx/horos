@@ -2,7 +2,7 @@
 
 **Build two worlds with the same premises. Find the object that breaks the conclusion.**
 
-[![Live workshop](https://img.shields.io/badge/live-workshop-923922)](https://antonsoo.github.io/horos/)
+[![Live workshop](https://img.shields.io/badge/live-workshop-923922)](https://anthonymerx.github.io/horos/)
 [![PolyForm Noncommercial license](https://img.shields.io/badge/license-PolyForm%20Noncommercial-26342f)](LICENSE)
 
 ![Horos: two premises beside a world made from placed objects](docs/assets/workshop-chromium-1440.png)
@@ -13,7 +13,7 @@ horse: the premise forms survive, while the conclusion changes. Aristotle uses
 these terms in _Prior Analytics_ I.4, 26a2–9. Horos makes the counterexample
 something a learner constructs, compares, reads, and takes away.
 
-[Open the workshop](https://antonsoo.github.io/horos/) or read the
+[Open the workshop](https://anthonymerx.github.io/horos/) or read the
 [scan-level audit and actual exercise](docs/audit.md#try-the-actual-work).
 [Publication evidence](docs/publication.md) separates source, hosted bytes,
 browser behavior, and CI.
@@ -315,7 +315,7 @@ the page-service offset, direct inspection and transcription policy. Its
 
 ## Contributing and license
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`8a8021f`](https://github.com/antonsoo/horos/tree/8a8021f) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`8a8021f`](https://github.com/anthonymerx/horos/tree/8a8021f) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the source and browser review process.
 Code, diagrams, English, and teaching Latin are [PolyForm Noncommercial 1.0.0](LICENSE).
