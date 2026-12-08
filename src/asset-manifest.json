@@ -1,8 +1,8 @@
 [
   {
     "path": "LICENSE.txt",
-    "bytes": 4654,
-    "sha256": "2d232e6377a6240eea59c32e73b3b4c7d69ad9d9b21c6eb0d0dd3e38b32d11b5",
+    "bytes": 4659,
+    "sha256": "9d8459a6d599b606a8115f358353377a6b84c42a452b8782b7a77b9e8af4c10b",
     "mime": "text/plain"
   },
   {
@@ -37,8 +37,8 @@
   },
   {
     "path": "sources/NOTICE.txt",
-    "bytes": 1747,
-    "sha256": "37c2495b93e22fe3e065e38b5e4a1351f3c19c15da83901d44cf6d6c0738d83c",
+    "bytes": 1752,
+    "sha256": "8c144415f93f096bc6d36e4bbedc8b354f517bd88108aac798162fe79bce4753",
     "mime": "text/plain"
   },
   {
