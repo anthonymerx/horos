@@ -1,8 +1,8 @@
 [
   {
     "path": "LICENSE.txt",
-    "bytes": 4654,
-    "sha256": "2d232e6377a6240eea59c32e73b3b4c7d69ad9d9b21c6eb0d0dd3e38b32d11b5",
+    "bytes": 4659,
+    "sha256": "9d8459a6d599b606a8115f358353377a6b84c42a452b8782b7a77b9e8af4c10b",
     "mime": "text/plain"
   },
   {
@@ -59,8 +59,8 @@
   },
   {
     "path": "sources/conditionals/NOTICE.txt",
-    "bytes": 2508,
-    "sha256": "4a932f5dfbd0e9fbbc2dd41c3f39f1b172c29328e04b323200f96fc68746c3ff",
+    "bytes": 2513,
+    "sha256": "f889a1a277f8bd7c0d356fd7ee5cdbfc86d0aecf2b3352bca0f0f44fa7845141",
     "mime": "text/plain"
   }
 ]
